@@ -16,7 +16,7 @@ Here are some ideas to get you started:
 -->
 
 
-- 🌱 I'm currently building [Zero One / zero-one](https://github.com/vsdeeper/zero-one) — a local-first desktop agent built for the future, centered on multi-task orchestration and continuous evolution.
+- 🌱 我正在做 [Zero One / zero-one](https://github.com/vsdeeper/zero-one) — 本地优先、面向未来的桌面智能助手，以多任务调度为核心，持续进化。
 - 📫 Email: vsdeeper@qq.com , WeChat: cscomo 💬
 
 ### Tech stack
