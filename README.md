@@ -16,17 +16,15 @@ Here are some ideas to get you started:
 -->
 
 
-- 🌱 I'm currently building [凡域 / fanyu-agent](https://github.com/vsdeeper/fanyu-agent) — a local-first AI chat agent with streaming conversation, tool calling (image gen / edit / vision), Agent Skills, and SQLite persistence. Stack: Next.js App Router, TypeScript, Vercel AI SDK, Ant Design X.
-- 🔭 Previously I focused on front-end visual development, generating code from configuration: [vswift](https://github.com/vsdeeper/vswift), [vswift-form](https://github.com/vsdeeper/vswift-form), [visual-development](https://github.com/vsdeeper/visual-development). Preview the [vswift home](https://vsdeeper.github.io/) to see that idea.
-- 🤔 I have plans to change my job recently, contact me 😄
+- 🌱 I'm currently building [Zero One / zero-one](https://github.com/vsdeeper/zero-one) — a local-first desktop agent built for the future, centered on multi-task orchestration and continuous evolution.
 - 📫 Email: vsdeeper@qq.com , WeChat: cscomo 💬
 
 ### Tech stack
 
-[![My Skills](https://skillicons.dev/icons?i=js,typescript,html,css,scss,vue,react,angular,nextjs,nodejs,nestjs,mysql,sqlite)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=js,typescript,html,css,scss,vue,react,angular,nextjs,nodejs,nestjs,mysql,sqlite,python,rust)](https://skillicons.dev)
 
 ### Tools I use
 
-[![My Skills](https://skillicons.dev/icons?i=vscode,vite,webpack,gulp,git,github,vitest,pnpm)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=vscode,vite,webpack,gulp,git,github,vitest,jest,pnpm,npm,yarn)](https://skillicons.dev)
 
 
